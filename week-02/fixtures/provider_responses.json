@@ -1,0 +1,5 @@
+{
+  "valid_text": {"text": "Your request is in the mock queue."},
+  "empty_text": {"text": ""},
+  "exception": {"error": "Fixture provider is unavailable."}
+}

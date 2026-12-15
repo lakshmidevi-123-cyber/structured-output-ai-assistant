@@ -1,0 +1,3 @@
+valid_text: Assistant [MOCK FIXTURE (no network call)]: Your request is in the mock queue.
+empty_text: Assistant [MOCK FIXTURE (no network call)]: The provider returned an empty response.
+exception: [chat error] Fixture provider is unavailable.

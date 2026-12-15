@@ -1,0 +1,8 @@
+Test,Expected behavior,Actual behavior
+W2-T01,Known providers are selectable and unknown provider is rejected,"PASS: mock selected; unknown name raises clear Unknown provider error. (automated test)"
+W2-T02,Missing OpenAI and Gemini credentials fail locally without network call,"PASS: both missing-key cases raised locally; mocked HTTP transport was not called. CLI Gemini also printed its missing-key message. (automated test + CLI run)"
+W2-T03,Valid text empty text and fixture exception have normalized UI outcomes,"PASS: valid fixture displays its text; empty fixture displays 'The provider returned an empty response.'; exception is caught and displayed as '[chat error] Fixture provider is unavailable.' (automated test + fixture demo)"
+W2-T04,Two conversation histories remain separate,"PASS: each conversation retained only its own input. (automated test)"
+W2-T05,Three async chunks combine; interrupted stream yields handled error,"PASS: chunks combined to 'First second third.'; interrupt after two chunks raised InterruptedStreamError. (automated test)"
+W2-T06,Empty input returns handled error; CLI exit ends without exception,"PASS: empty input raised handled ChatError; CLI mock replied to 'Hello backend' and exited with 'Chat ended.' (automated test + CLI run)"
+W2-REGRESSION,Full offline test suite passes, "PASS: 6 tests ran; all passed."
