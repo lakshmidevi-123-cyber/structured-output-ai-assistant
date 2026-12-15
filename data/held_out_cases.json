@@ -1,0 +1,6 @@
+[
+  {"id":"H01","message":"Which office publishes the next application notice?","expected_category":"admissions"},
+  {"id":"H02","message":"Where should I look for the exam schedule?","expected_category":"academics"},
+  {"id":"H03","message":"I need a copy of my invoice","expected_category":"fees"},
+  {"id":"H04","message":"May I use the microscope room this afternoon?","expected_category":"laboratory"}
+]

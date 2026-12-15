@@ -1,0 +1,5 @@
+Test,Expected behavior,Actual behavior
+T01,"Four categories allowlisted; invalid labels and empty replies rejected","PASS: validator demo accepted the valid record and rejected invalid category, empty reply, malformed JSON, and missing field (5/5 expected outcomes)."
+T02,"Twelve distinct messages evaluated; mock visibly identified","PASS: 12 distinct records evaluated; all labeled MOCK; 12/12 category matches."
+T03,"Two prompt versions and held-out input list submitted","PASS: prompt versions 1 and 2 are included; held-out dataset has 4 records and evaluated 4/4 category matches."
+HOLDOUT,"Separate held-out set evaluated","PASS: 4/4 category matches."

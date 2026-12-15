@@ -1,0 +1,14 @@
+[
+  {"id":"T01","message":"Where can I find the application form?","expected_category":"admissions"},
+  {"id":"T02","message":"Is enrollment open for the next intake?","expected_category":"admissions"},
+  {"id":"T03","message":"Who handles new student applications?","expected_category":"admissions"},
+  {"id":"T04","message":"Where is the course timetable?","expected_category":"academics"},
+  {"id":"T05","message":"When is the examination date?","expected_category":"academics"},
+  {"id":"T06","message":"How do I contact my academic advisor?","expected_category":"academics"},
+  {"id":"T07","message":"Where can I see the tuition fee notice?","expected_category":"fees"},
+  {"id":"T08","message":"How do I request a payment receipt?","expected_category":"fees"},
+  {"id":"T09","message":"What is the refund process?","expected_category":"fees"},
+  {"id":"T10","message":"Can I borrow laboratory equipment?","expected_category":"laboratory"},
+  {"id":"T11","message":"Where is the laboratory safety handbook?","expected_category":"laboratory"},
+  {"id":"T12","message":"How do I book an experiment bench?","expected_category":"laboratory"}
+]

@@ -1,0 +1,5 @@
+[
+  {"message":"How do I apply for the fall intake?","output":{"category":"admissions","reply":"Please check the official admissions notice or contact the admissions desk."}},
+  {"message":"When is the exam?","output":{"category":"academics","reply":"I cannot confirm an examination date; please check the official examination notice."}},
+  {"message":"Can I borrow a microscope?","output":{"category":"laboratory","reply":"Please check the laboratory handbook or contact the lab coordinator."}}
+]
