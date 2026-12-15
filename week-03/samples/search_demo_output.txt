@@ -1,0 +1,9 @@
+Execution mode: OFFLINE CURATED CONCEPT VECTORS (no model or network call)
+Indexed records: 8; searchable text: title + description; metadata: id, category, date, title
+Q01: Storytelling with Data | score=0.824 | DISPLAY | expected=WS01
+Q02: Calm and Confident Public Speaking | score=0.616 | DISPLAY | expected=WS02
+Q03: Python for Spreadsheet Automation | score=0.855 | DISPLAY | expected=WS03
+Q04: Planning Projects with Kanban | score=0.094 | HIDE | expected=no result
+Vector demo: cosine(1, 0),(1, 1)=0.7071; cosine(1, 0),(0, 1)=0.0000; Euclidean distances=1.0000,1.4142
+Paraphrase: lexical=0.083; concept-vector=0.824; expected=WS01
+Paraphrase: lexical=0.182; concept-vector=0.628; expected=WS01

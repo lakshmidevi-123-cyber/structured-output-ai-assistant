@@ -1,0 +1,6 @@
+[
+  {"id":"Q01","query":"How can I make charts tell a compelling story?","expected_id":"WS01","should_display":true},
+  {"id":"Q02","query":"How do I steady my nerves before talking to a crowd?","expected_id":"WS02","should_display":true},
+  {"id":"Q03","query":"Can I stop doing repetitive spreadsheet calculations by hand?","expected_id":"WS03","should_display":true},
+  {"id":"Q04","query":"Where can I repair a bicycle?","expected_id":null,"should_display":false}
+]

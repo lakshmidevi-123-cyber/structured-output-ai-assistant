@@ -1,0 +1,8 @@
+Test,Expected behavior,Actual behavior
+W3-T01,Index eight fictional records with title category and date fields,"PASS: 8 records loaded with unique IDs; each includes title, category, date, and description."
+W3-T02,Paraphrased query retrieves expected semantic result above lexical baseline,"PASS: Q01 retrieved WS01 Storytelling with Data; lexical Jaccard=0.083 vs curated concept cosine=0.824. A second paraphrase scored lexical=0.182 vs concept cosine=0.628 for WS01."
+W3-T03,Three relevant queries display the expected top result,"PASS: Q01 Storytelling with Data (0.824), Q02 Calm and Confident Public Speaking (0.616), and Q03 Python for Spreadsheet Automation (0.855) displayed as expected."
+W3-T04,Unrelated query is hidden,"PASS: Q04 bicycle repair's top candidate scored 0.094, below the 0.12 display threshold; result hidden."
+W3-T05,Cosine similarities and Euclidean comparisons match calculated values,"PASS: cosine((1,0),(1,1))=0.7071; cosine((1,0),(0,1))=0; Euclidean distances=1 and 1.4142."
+W3-T06,Empty query returns no display result,"PASS: empty query produced no display match."
+W3-REGRESSION,All offline regression tests pass,"PASS: 6 tests ran; all passed."

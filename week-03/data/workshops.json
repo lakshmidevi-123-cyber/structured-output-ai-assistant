@@ -1,0 +1,10 @@
+[
+  {"id":"WS01","title":"Storytelling with Data","category":"Communication","date":"2027-01-12","description":"Turn charts and analysis into a clear narrative presentation that makes important insights memorable."},
+  {"id":"WS02","title":"Calm and Confident Public Speaking","category":"Communication","date":"2027-01-18","description":"Practice speeches for an audience and manage stage nerves with breathing, pacing, and rehearsal."},
+  {"id":"WS03","title":"Python for Spreadsheet Automation","category":"Technology","date":"2027-01-23","description":"Use Python scripts to automate repetitive Excel reports, formulas, and spreadsheet calculations."},
+  {"id":"WS04","title":"Designing Accessible Slides","category":"Design","date":"2027-02-02","description":"Create readable slide decks with accessible colors, clear layouts, and useful image descriptions."},
+  {"id":"WS05","title":"Planning Projects with Kanban","category":"Productivity","date":"2027-02-09","description":"Organize team tasks on a visual board, limit work in progress, and spot delivery bottlenecks."},
+  {"id":"WS06","title":"Introduction to Data Privacy","category":"Technology","date":"2027-02-16","description":"Learn practical ways to protect personal information, reduce data exposure, and handle records responsibly."},
+  {"id":"WS07","title":"Creative Problem Solving","category":"Leadership","date":"2027-02-21","description":"Use brainstorming and structured experiments to explore options and solve unfamiliar team challenges."},
+  {"id":"WS08","title":"Basics of First Aid","category":"Wellbeing","date":"2027-03-01","description":"Learn initial response steps for common injuries, emergency communication, and basic safety checks."}
+]
